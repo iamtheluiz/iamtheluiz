@@ -11,7 +11,7 @@ Sou Analista de Frontend na TOTVS, atuando em engenharia de plataforma e Develop
 
 <p align="center">
   <a href="https://luizvasconcellos.com.br/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0E7490?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
-  <a href="https://luizvasconcellos.com.br/po-ui/"><img src="https://img.shields.io/badge/Estudo%20de%20caso-PO%20UI-334155?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Estudo de caso do PO UI"></a>
+  <a href="https://luizvasconcellos.com.br/po-ui/"><img src="https://img.shields.io/badge/Contribui%C3%A7%C3%B5es%20no%20PO%20UI-334155?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Contribuições no PO UI"></a>
   <a href="https://luizvasconcellos.com.br/curriculo-luiz-gustavo.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-475569?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik02IDJoOGw0IDR2MTZINlYyem04IDEuNVY3aDMuNUwxNCAzLjV6TTguNSAxMWg3djEuNWgtN1YxMXptMCAzLjVoN1YxNmgtN3YtMS41em0wIDMuNWg0LjV2MS41SDguNVYxOHoiLz48L3N2Zz4%3D&logoColor=white" alt="Currículo em PDF"></a>
   <a href="https://www.linkedin.com/in/luiz-gustavo-da-silva-vasconcellos/"><img src="https://img.shields.io/badge/LinkedIn-334155?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
@@ -106,5 +106,5 @@ Também uso ferramentas de IA no desenvolvimento: GitHub Copilot e Devin (uso an
 </table>
 
 <p align="center">
-  <em>Quer conhecer melhor meu trabalho? Os projetos e estudos de caso estão em <a href="https://luizvasconcellos.com.br/">luizvasconcellos.com.br</a>.</em>
+  <em>Quer conhecer melhor meu trabalho? Os projetos e as contribuições estão em <a href="https://luizvasconcellos.com.br/">luizvasconcellos.com.br</a>.</em>
 </p>
