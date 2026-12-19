@@ -7,7 +7,7 @@
   </a>
 </p>
 
-Sou Analista de Frontend na TOTVS, atuando em engenharia de plataforma e Developer Experience no **PO UI**, a biblioteca open source de componentes Angular da TOTVS. Trabalho do handoff do Figma à API pública, passando por testes, acessibilidade, performance e publicação de versões.
+Sou Analista de Frontend na TOTVS, atuando em engenharia de plataforma e Developer Experience no **PO UI**, a biblioteca open source de componentes Angular da TOTVS. Trabalho do handoff do Figma à API pública, passando por testes, acessibilidade, performance e documentação.
 
 <p align="center">
   <a href="https://luizvasconcellos.com.br/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0E7490?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
@@ -38,8 +38,8 @@ No PO UI, contribuo para a biblioteca de componentes e para o portal de document
         <sub>Levei o projeto ao Angular 22 e entreguei previews ao vivo (a ideia já existia e foi confirmada como dor do usuário em pesquisa de melhoria do portal), busca global e o tema padrão Evo, retrocompatível.</sub>
       </td>
       <td width="50%" valign="top">
-        <strong>📦 20 versões publicadas</strong><br/>
-        <sub>Publiquei os pacotes da biblioteca em 20 versões entre 2025 e 2026.</sub>
+        <strong>🧪 Testes e qualidade</strong><br/>
+        <sub>Estruturei a estratégia de testes dos componentes com Jasmine/TestBed, <code>fakeAsync</code>, integração, regressão e E2E.</sub>
       </td>
     </tr>
   </tbody>
@@ -65,18 +65,11 @@ No PO UI, contribuo para a biblioteca de componentes e para o portal de document
   <img src="https://img.shields.io/badge/GitHub%20Actions-334155?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=iamtheluiz&theme=github_dark&layout=compact&hide_border=true&custom_title=Linguagens&langs_count=6">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamtheluiz&theme=graywhite&layout=compact&hide_border=true&custom_title=Linguagens&langs_count=6" alt="Linguagens mais usadas nos meus repositórios">
-  </picture>
-</p>
-
 Também uso ferramentas de IA no desenvolvimento: GitHub Copilot e Devin (uso anterior na TOTVS), Kiro (atual, na TOTVS) e OpenCode (projetos pessoais).
 
 ### 🎓 Formação e certificações
 
-- **Bacharel em Engenharia da Computação** pela USJ
+- **Bacharel em Engenharia da Computação** pela USJT (Universidade São Judas Tadeu)
 - **Técnico em Informática para Internet** pela ETEC
 - Cursei **Gestão da Tecnologia da Informação** na UNINTER (2024–2026)
 
